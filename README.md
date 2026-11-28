@@ -396,5 +396,5 @@ Results: `<add summary>`
 | `Khadeeja Hafeez` | Automation, voice and notifications |
 
 ---
-
+Contributor: <Khadeeja Hafeez> – tested the app and helped improve the login and medicine reminder screens.
 <p align="center"><b>Because caring for your parents shouldn't depend on how close you live to them.</b></p>
