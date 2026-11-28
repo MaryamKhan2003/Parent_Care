@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| 🌐 **Live app** |[ `https://parentcare.streamlit.app/`] |
+| 🌐 **Live app** |[`https://parentcare.streamlit.app/`] |
 | 🎬 **Demo video (2 min)** | `<add video link>` |
 | 📊 **Pitch deck** | [`https://docs.google.com/presentation/d/1RSec2p6yQuzZUy-sFYnSnNYdCwxXVEAr/edit?usp=drive_link&ouid=104277936328582843315&rtpof=true&sd=true`](docs/ParentCare_Pitch_Deck.pdf) |
 | 📄 **Project report** | `<add link or file>` |
