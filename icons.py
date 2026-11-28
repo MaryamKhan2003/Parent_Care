@@ -54,9 +54,9 @@ def page_icon():
 
 
 def icon_css() -> str:
-    tiles = {"taken": "pill", "unwell": "unwell", "help": "bell", "good": "good"}
+    tiles = {"take_": "pill", "unwell": "unwell", "help": "bell", "good": "good"}   # "take_" = every "I took <medicine>" button
     tile_rules = "".join(
-        f'.st-key-tile_{k} button p:before{{background-image:url("{_uri(v, 112)}");}}' for k, v in tiles.items())
+        f'[class*="st-key-tile_{k}"] button p:before{{background-image:url("{_uri(v, 112)}");}}' for k, v in tiles.items())
     logo = _uri("logo", 160)
     return f"""<style>
 .pi{{ width:100%; height:100%; object-fit:contain; display:block; }}
