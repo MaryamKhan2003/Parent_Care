@@ -12,7 +12,7 @@
 |---|---|
 | 🌐 **Live app** |`https://parentcare.streamlit.app/` |
 | 🎬 **Demo video (2 min)** | `<add video link>` |
-| 📊 **Pitch deck** | [`https://docs.google.com/presentation/d/1-22rCRCcjz7_YMHrUnwhyFKPggFZMHFq/edit?usp=sharing&ouid=104277936328582843315&rtpof=true&sd=true`](docs/ParentCare_Pitch_Deck.pdf) |
+| 📊 **Pitch deck** | [`https://docs.google.com/presentation/d/179WkkSyj8cNdEOjk9P5YXAKNQ-qDlkqF/edit?usp=drive_link&ouid=106235757295114030204&rtpof=true&sd=true`] |
 | 📄 **Project report** | [`https://drive.google.com/file/d/1nMmeIBa5D_CHnhzIar9-FXYkmMWiCKlv/view?usp=sharing`](docs/ParentCare_Pitch_Deck.pdf) |
 
 ---
