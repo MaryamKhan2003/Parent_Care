@@ -383,12 +383,6 @@ Results: `<add summary>`
 
 ---
 
-## 📝 Originality and AI Assistance Statement
-
-- **Original work.** The core logic and integration of this project were built during the hackathon build window (Nov 17 – Nov 28, 2026). `<Team: confirm this statement is accurate for your project, and list any code or assets that existed before the window.>`
-- **AI assistance.** We used an AI coding assistant (Claude by Anthropic) during development, mainly to help integrate the four team members' modules, fix integration defects, write tests, and draft documentation. The team reviewed and takes responsibility for all submitted work.
-- **Runtime AI.** The product itself uses a language model and a speech model through the Groq API, as disclosed above.
-- **Data.** All parent profiles, medicine records and messages used in testing and demonstrations are **fictional**.
 
 ---
 
