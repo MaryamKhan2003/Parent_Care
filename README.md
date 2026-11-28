@@ -233,7 +233,7 @@ This creates a fictional demo family. Log in with phone `03001234567` and passwo
 ### 5. Run the app
 
 ```bash
-streamlit run app.py
+https://parentcare.streamlit.app/
 ```
 
 Open the link (usually `http://localhost:8501`). To see both sides:
