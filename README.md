@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| 🌐 **Live app** |`https://parentcare.streamlit.app/` |
+| 🌐 **Live app** |https://parentcare.streamlit.app/ |
 | 🎬 **Demo video (2 min)** | https://drive.google.com/file/d/14os-WjsLDr2ZFxLfR5_Qi9QWMBWUKx0i/view?usp=sharing|
 | 📊 **Pitch deck** | https://docs.google.com/presentation/d/179WkkSyj8cNdEOjk9P5YXAKNQ-qDlkqF/edit?usp=sharing&ouid=106235757295114030204&rtpof=true&sd=true |
 | 📄 **Project report** | https://drive.google.com/file/d/1XFq-Q3l0imnPDovZJI7Rdsl9xU2msD5U/view?usp=sharing |
