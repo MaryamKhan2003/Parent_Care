@@ -391,7 +391,7 @@ Results: `<add summary>`
 | Member | Role |
 |---|---|
 | `Faryal Saleem` | Frontend and dashboard |
-| `Mishal Islam` | Backend and database |
+| `Mishal Islam ` | Backend and database |
 | `Maryam Khan` | AI agent and Urdu conversation |
 | `Khadeeja Hafeez` | Automation, voice and notifications |
 
